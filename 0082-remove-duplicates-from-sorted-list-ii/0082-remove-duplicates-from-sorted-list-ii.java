@@ -1,4 +1,3 @@
-
 class Solution {
     public ListNode deleteDuplicates(ListNode head) {
         ListNode d = new ListNode(0);
